@@ -1,0 +1,17 @@
+.auth-input {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 10px;
+}
+
+.auth-input-label {
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.auth-input-field {
+    padding: 12px 14px;
+    border: 1px solid #ddd;
+    border-radius: 10px; 
+}

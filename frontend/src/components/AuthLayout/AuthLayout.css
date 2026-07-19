@@ -1,1 +1,66 @@
-function 
+/* === AuthLayout.tsx === */
+.auth-layout {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    min-height: 100vh;
+    background: #ffffff;
+}
+
+.auth-layout-left {
+    background: #4a148c;
+    color: white;
+    position: relative;
+    overflow: hidden;
+
+}
+
+.auth-layout-right {
+    background-color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 48px;
+}
+
+.auth-content {
+    width: min(100%, 320px);
+    transform: translateY(-6%);
+}
+
+.auth-layout-header {
+    margin-bottom: 32px;
+}
+
+.auth-layout-logo {
+    width: clamp(72px, 12vw, 140px);
+    height: auto;
+    margin-bottom: 32px;
+}
+
+.auth-layout-header h1{
+    margin: 0 0 10px;
+    font-size: clamp(32px, 3vw, 44px);
+    line-height: 1.1;
+
+}
+
+.auth-layout-header p {
+    margin: 0;
+    font-size: 15px;
+    color: #6b7280;
+}
+
+/* === Signin.tsx === */
+
+.auth-form {
+    background-color: green;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+
+.auth-form-options {
+    display: flex;
+    justify-content: flex-end;
+}
